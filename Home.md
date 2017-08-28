@@ -1,0 +1,1 @@
+All of them lays in shared memory.
